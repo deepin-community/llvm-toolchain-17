@@ -159,12 +159,6 @@ LDFLAGS_EXTRA += -latomic
 endif
 
 Z3_FLAG = -DLLVM_ENABLE_Z3_SOLVER=OFF
-ifeq ($(shell dpkg --compare-versions $(shell dpkg-query -W -f '$${Version}' libz3-dev) gt 4.7.0; echo $$?),0)
-# no ocaml support in main for Ubuntu
-ifneq ($(shell dpkg-vendor --derives-from Ubuntu && echo yes),yes)
-	Z3_FLAG = -DLLVM_ENABLE_Z3_SOLVER=ON
-endif
-endif
 STAGE_2_CMAKE_EXTRA += $(Z3_FLAG)
 
 # Change the default CPU for s390x

@@ -23,7 +23,7 @@ Build-Depends: debhelper (>= 10.0), cmake, ninja-build,
     ocaml-findlib [amd64 arm64 armhf ppc64el riscv64 s390x],
     libctypes-ocaml-dev [amd64 arm64 armhf ppc64el riscv64 s390x],
     dh-exec, dh-ocaml [amd64 arm64 armhf ppc64el riscv64 s390x],
-    libpfm4-dev [linux-any], python3-setuptools, libz3-dev,
+    libpfm4-dev [linux-any], python3-setuptools,
 #    llvm-spirv-17 [amd64 arm64 armel armhf i386 mips64el ppc64 ppc64el riscv64 s390x] <!stage1> | hello [!i386],
     llvm-spirv-17 [amd64 arm64 armhf i386 ppc64 ppc64el riscv64 s390x sw64] <!stage1> | hello,
     spirv-tools [linux-any] <!stage1> | hello [!i386],
@@ -415,7 +415,7 @@ Architecture: any
 Depends: ${shlibs:Depends}, libffi-dev, ${misc:Depends},
  llvm-17 (= ${binary:Version}), libllvm17 (= ${binary:Version}), libncurses-dev,
  llvm-17-tools (= ${binary:Version}), libclang-cpp17 (= ${binary:Version}),
- libz3-dev, libxml2-dev
+ libxml2-dev
 Description: Modular compiler and toolchain technologies, libraries and headers
  LLVM is a collection of libraries and tools that make it easy to build
  compilers, optimizers, just-in-time code generators, and many other
