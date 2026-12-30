@@ -1,3 +1,9 @@
+llvm-toolchain-17 (1:17.0.6-5deepin10) unstable; urgency=medium
+
+  * Disable the Z3 solver and drop the libz3-dev dependency.
+
+ -- xinpeng.wang <wangxinpeng@uniontech.com>  Tue, 29 Dec 2026 16:37:14 +0800
+
 llvm-toolchain-17 (1:17.0.6-5deepin9) unstable; urgency=medium
 
   * Rebuild with LTO enabled (dpkg vendor feature optimize/lto).
